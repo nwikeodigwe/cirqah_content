@@ -7,7 +7,7 @@ export default defineConfig({
   name: 'default',
   title: 'cirqah',
 
-  projectId: 'qvxr50ae',
+  projectId: import.meta.env.VITE_PROJECT_ID,
   dataset: 'page_content',
 
   plugins: [structureTool(), visionTool()],
